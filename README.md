@@ -18,11 +18,13 @@ This repository contains my LeetCode solutions, showcasing my problem-solving sk
 ## String
 |  |
 | ------- |
+| [0030-substring-with-concatenation-of-all-words](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0030-substring-with-concatenation-of-all-words) |
 | [0038-count-and-say](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0038-count-and-say) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 ## Hash Table
 |  |
 | ------- |
+| [0030-substring-with-concatenation-of-all-words](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0030-substring-with-concatenation-of-all-words) |
 | [0037-sudoku-solver](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0037-sudoku-solver) |
 ## Backtracking
 |  |
@@ -72,4 +74,8 @@ This repository contains my LeetCode solutions, showcasing my problem-solving sk
 |  |
 | ------- |
 | [2097-valid-arrangement-of-pairs](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/2097-valid-arrangement-of-pairs) |
+## Sliding Window
+|  |
+| ------- |
+| [0030-substring-with-concatenation-of-all-words](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0030-substring-with-concatenation-of-all-words) |
 <!---LeetCode Topics End-->
