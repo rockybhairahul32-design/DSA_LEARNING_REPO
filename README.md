@@ -18,12 +18,14 @@ This repository contains my LeetCode solutions, showcasing my problem-solving sk
 ## String
 |  |
 | ------- |
+| [0013-roman-to-integer](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0013-roman-to-integer) |
 | [0030-substring-with-concatenation-of-all-words](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0030-substring-with-concatenation-of-all-words) |
 | [0038-count-and-say](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0038-count-and-say) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 ## Hash Table
 |  |
 | ------- |
+| [0013-roman-to-integer](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0013-roman-to-integer) |
 | [0030-substring-with-concatenation-of-all-words](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0030-substring-with-concatenation-of-all-words) |
 | [0037-sudoku-solver](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0037-sudoku-solver) |
 ## Backtracking
@@ -78,4 +80,8 @@ This repository contains my LeetCode solutions, showcasing my problem-solving sk
 |  |
 | ------- |
 | [0030-substring-with-concatenation-of-all-words](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0030-substring-with-concatenation-of-all-words) |
+## Math
+|  |
+| ------- |
+| [0013-roman-to-integer](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0013-roman-to-integer) |
 <!---LeetCode Topics End-->
