@@ -84,4 +84,12 @@ This repository contains my LeetCode solutions, showcasing my problem-solving sk
 |  |
 | ------- |
 | [0013-roman-to-integer](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0013-roman-to-integer) |
+## Linked List
+|  |
+| ------- |
+| [0024-swap-nodes-in-pairs](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0024-swap-nodes-in-pairs) |
+## Recursion
+|  |
+| ------- |
+| [0024-swap-nodes-in-pairs](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0024-swap-nodes-in-pairs) |
 <!---LeetCode Topics End-->
