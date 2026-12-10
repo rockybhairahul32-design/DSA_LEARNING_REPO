@@ -11,6 +11,7 @@ This repository contains my LeetCode solutions, showcasing my problem-solving sk
 | [0035-search-insert-position](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0035-search-insert-position) |
 | [0037-sudoku-solver](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0037-sudoku-solver) |
 | [2097-valid-arrangement-of-pairs](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/2097-valid-arrangement-of-pairs) |
+| [2295-replace-elements-in-an-array](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/2295-replace-elements-in-an-array) |
 ## Binary Search
 |  |
 | ------- |
@@ -31,6 +32,7 @@ This repository contains my LeetCode solutions, showcasing my problem-solving sk
 | [0013-roman-to-integer](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0013-roman-to-integer) |
 | [0030-substring-with-concatenation-of-all-words](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0030-substring-with-concatenation-of-all-words) |
 | [0037-sudoku-solver](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0037-sudoku-solver) |
+| [2295-replace-elements-in-an-array](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/2295-replace-elements-in-an-array) |
 ## Backtracking
 |  |
 | ------- |
@@ -101,4 +103,8 @@ This repository contains my LeetCode solutions, showcasing my problem-solving sk
 |  |
 | ------- |
 | [0032-longest-valid-parentheses](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0032-longest-valid-parentheses) |
+## Simulation
+|  |
+| ------- |
+| [2295-replace-elements-in-an-array](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/2295-replace-elements-in-an-array) |
 <!---LeetCode Topics End-->
