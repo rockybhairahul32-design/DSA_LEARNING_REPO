@@ -11,6 +11,7 @@ This repository contains my LeetCode solutions, showcasing my problem-solving sk
 | [0035-search-insert-position](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0035-search-insert-position) |
 | [0036-valid-sudoku](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0036-valid-sudoku) |
 | [0037-sudoku-solver](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0037-sudoku-solver) |
+| [0039-combination-sum](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0039-combination-sum) |
 | [2097-valid-arrangement-of-pairs](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/2097-valid-arrangement-of-pairs) |
 | [2295-replace-elements-in-an-array](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/2295-replace-elements-in-an-array) |
 ## Binary Search
@@ -39,6 +40,7 @@ This repository contains my LeetCode solutions, showcasing my problem-solving sk
 |  |
 | ------- |
 | [0037-sudoku-solver](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0037-sudoku-solver) |
+| [0039-combination-sum](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0039-combination-sum) |
 ## Matrix
 |  |
 | ------- |
