@@ -14,6 +14,7 @@ This repository contains my LeetCode solutions, showcasing my problem-solving sk
 | [0039-combination-sum](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0039-combination-sum) |
 | [0040-combination-sum-ii](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0040-combination-sum-ii) |
 | [0041-first-missing-positive](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0041-first-missing-positive) |
+| [0042-trapping-rain-water](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0042-trapping-rain-water) |
 | [2097-valid-arrangement-of-pairs](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/2097-valid-arrangement-of-pairs) |
 | [2295-replace-elements-in-an-array](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/2295-replace-elements-in-an-array) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
@@ -64,6 +65,7 @@ This repository contains my LeetCode solutions, showcasing my problem-solving sk
 |  |
 | ------- |
 | [0032-longest-valid-parentheses](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0032-longest-valid-parentheses) |
+| [0042-trapping-rain-water](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0042-trapping-rain-water) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 ## Greedy
 |  |
@@ -116,10 +118,19 @@ This repository contains my LeetCode solutions, showcasing my problem-solving sk
 |  |
 | ------- |
 | [0032-longest-valid-parentheses](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0032-longest-valid-parentheses) |
+| [0042-trapping-rain-water](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0042-trapping-rain-water) |
 | [0044-wildcard-matching](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0044-wildcard-matching) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 ## Simulation
 |  |
 | ------- |
 | [2295-replace-elements-in-an-array](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/2295-replace-elements-in-an-array) |
+## Two Pointers
+|  |
+| ------- |
+| [0042-trapping-rain-water](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0042-trapping-rain-water) |
+## Monotonic Stack
+|  |
+| ------- |
+| [0042-trapping-rain-water](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0042-trapping-rain-water) |
 <!---LeetCode Topics End-->
