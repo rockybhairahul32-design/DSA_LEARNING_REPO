@@ -30,6 +30,7 @@ This repository contains my LeetCode solutions, showcasing my problem-solving sk
 | [0030-substring-with-concatenation-of-all-words](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0030-substring-with-concatenation-of-all-words) |
 | [0032-longest-valid-parentheses](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0032-longest-valid-parentheses) |
 | [0038-count-and-say](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0038-count-and-say) |
+| [0044-wildcard-matching](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0044-wildcard-matching) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 ## Hash Table
 |  |
@@ -67,6 +68,7 @@ This repository contains my LeetCode solutions, showcasing my problem-solving sk
 ## Greedy
 |  |
 | ------- |
+| [0044-wildcard-matching](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0044-wildcard-matching) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 ## Bracket Sequences
 |  |
@@ -109,10 +111,12 @@ This repository contains my LeetCode solutions, showcasing my problem-solving sk
 |  |
 | ------- |
 | [0024-swap-nodes-in-pairs](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0024-swap-nodes-in-pairs) |
+| [0044-wildcard-matching](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0044-wildcard-matching) |
 ## Dynamic Programming
 |  |
 | ------- |
 | [0032-longest-valid-parentheses](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0032-longest-valid-parentheses) |
+| [0044-wildcard-matching](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0044-wildcard-matching) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 ## Simulation
 |  |
