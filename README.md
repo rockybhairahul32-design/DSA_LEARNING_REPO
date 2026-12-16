@@ -16,6 +16,7 @@ This repository contains my LeetCode solutions, showcasing my problem-solving sk
 | [0041-first-missing-positive](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0041-first-missing-positive) |
 | [0042-trapping-rain-water](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0042-trapping-rain-water) |
 | [0046-permutations](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0046-permutations) |
+| [0047-permutations-ii](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0047-permutations-ii) |
 | [2097-valid-arrangement-of-pairs](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/2097-valid-arrangement-of-pairs) |
 | [2295-replace-elements-in-an-array](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/2295-replace-elements-in-an-array) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
@@ -50,6 +51,7 @@ This repository contains my LeetCode solutions, showcasing my problem-solving sk
 | [0039-combination-sum](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0039-combination-sum) |
 | [0040-combination-sum-ii](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0040-combination-sum-ii) |
 | [0046-permutations](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0046-permutations) |
+| [0047-permutations-ii](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0047-permutations-ii) |
 ## Matrix
 |  |
 | ------- |
@@ -135,4 +137,8 @@ This repository contains my LeetCode solutions, showcasing my problem-solving sk
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0042-trapping-rain-water) |
+## Sorting
+|  |
+| ------- |
+| [0047-permutations-ii](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0047-permutations-ii) |
 <!---LeetCode Topics End-->
