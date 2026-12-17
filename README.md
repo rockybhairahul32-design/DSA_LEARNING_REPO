@@ -48,6 +48,7 @@ This repository contains my LeetCode solutions, showcasing my problem-solving sk
 | [0044-wildcard-matching](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0044-wildcard-matching) |
 | [0049-group-anagrams](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0049-group-anagrams) |
 | [0065-valid-number](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0065-valid-number) |
+| [0067-add-binary](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0067-add-binary) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [3499-maximize-active-section-with-trade-i](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/3499-maximize-active-section-with-trade-i) |
 ## Hash Table
@@ -138,6 +139,7 @@ This repository contains my LeetCode solutions, showcasing my problem-solving sk
 | [0060-permutation-sequence](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0060-permutation-sequence) |
 | [0062-unique-paths](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0062-unique-paths) |
 | [0066-plus-one](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0066-plus-one) |
+| [0067-add-binary](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0067-add-binary) |
 ## Linked List
 |  |
 | ------- |
@@ -167,6 +169,7 @@ This repository contains my LeetCode solutions, showcasing my problem-solving sk
 | ------- |
 | [0054-spiral-matrix](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0054-spiral-matrix) |
 | [0059-spiral-matrix-ii](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0059-spiral-matrix-ii) |
+| [0067-add-binary](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0067-add-binary) |
 | [2295-replace-elements-in-an-array](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/2295-replace-elements-in-an-array) |
 ## Two Pointers
 |  |
@@ -200,4 +203,8 @@ This repository contains my LeetCode solutions, showcasing my problem-solving sk
 |  |
 | ------- |
 | [0062-unique-paths](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0062-unique-paths) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0067-add-binary](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0067-add-binary) |
 <!---LeetCode Topics End-->
