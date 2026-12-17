@@ -53,6 +53,7 @@ This repository contains my LeetCode solutions, showcasing my problem-solving sk
 | [0067-add-binary](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0067-add-binary) |
 | [0068-text-justification](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0068-text-justification) |
 | [0071-simplify-path](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0071-simplify-path) |
+| [0072-edit-distance](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0072-edit-distance) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [3499-maximize-active-section-with-trade-i](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/3499-maximize-active-section-with-trade-i) |
 ## Hash Table
@@ -171,6 +172,7 @@ This repository contains my LeetCode solutions, showcasing my problem-solving sk
 | [0063-unique-paths-ii](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0064-minimum-path-sum) |
 | [0070-climbing-stairs](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0070-climbing-stairs) |
+| [0072-edit-distance](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0072-edit-distance) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 ## Simulation
 |  |
