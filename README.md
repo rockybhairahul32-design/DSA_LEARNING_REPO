@@ -24,6 +24,7 @@ This repository contains my LeetCode solutions, showcasing my problem-solving sk
 | [0055-jump-game](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0055-jump-game) |
 | [0056-merge-intervals](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0056-merge-intervals) |
 | [0057-insert-interval](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0057-insert-interval) |
+| [0059-spiral-matrix-ii](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0059-spiral-matrix-ii) |
 | [2097-valid-arrangement-of-pairs](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/2097-valid-arrangement-of-pairs) |
 | [2295-replace-elements-in-an-array](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/2295-replace-elements-in-an-array) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
@@ -71,6 +72,7 @@ This repository contains my LeetCode solutions, showcasing my problem-solving sk
 | [0036-valid-sudoku](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0036-valid-sudoku) |
 | [0037-sudoku-solver](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0037-sudoku-solver) |
 | [0054-spiral-matrix](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0054-spiral-matrix) |
+| [0059-spiral-matrix-ii](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0059-spiral-matrix-ii) |
 ## Algorithm X
 |  |
 | ------- |
@@ -150,6 +152,7 @@ This repository contains my LeetCode solutions, showcasing my problem-solving sk
 |  |
 | ------- |
 | [0054-spiral-matrix](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0054-spiral-matrix) |
+| [0059-spiral-matrix-ii](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0059-spiral-matrix-ii) |
 | [2295-replace-elements-in-an-array](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/2295-replace-elements-in-an-array) |
 ## Two Pointers
 |  |
