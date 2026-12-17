@@ -114,6 +114,7 @@ This repository contains my LeetCode solutions, showcasing my problem-solving sk
 |  |
 | ------- |
 | [0013-roman-to-integer](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0013-roman-to-integer) |
+| [0050-powx-n](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0050-powx-n) |
 ## Linked List
 |  |
 | ------- |
@@ -123,6 +124,7 @@ This repository contains my LeetCode solutions, showcasing my problem-solving sk
 | ------- |
 | [0024-swap-nodes-in-pairs](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0024-swap-nodes-in-pairs) |
 | [0044-wildcard-matching](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0044-wildcard-matching) |
+| [0050-powx-n](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0050-powx-n) |
 ## Dynamic Programming
 |  |
 | ------- |
