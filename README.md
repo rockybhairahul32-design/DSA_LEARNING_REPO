@@ -134,6 +134,7 @@ This repository contains my LeetCode solutions, showcasing my problem-solving sk
 |  |
 | ------- |
 | [0024-swap-nodes-in-pairs](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0024-swap-nodes-in-pairs) |
+| [0061-rotate-list](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0061-rotate-list) |
 ## Recursion
 |  |
 | ------- |
@@ -160,6 +161,7 @@ This repository contains my LeetCode solutions, showcasing my problem-solving sk
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0042-trapping-rain-water) |
+| [0061-rotate-list](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0061-rotate-list) |
 ## Monotonic Stack
 |  |
 | ------- |
