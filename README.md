@@ -33,6 +33,7 @@ This repository contains my LeetCode solutions, showcasing my problem-solving sk
 | [0074-search-a-2d-matrix](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0074-search-a-2d-matrix) |
 | [0075-sort-colors](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0075-sort-colors) |
 | [0078-subsets](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0078-subsets) |
+| [0079-word-search](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0079-word-search) |
 | [2097-valid-arrangement-of-pairs](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/2097-valid-arrangement-of-pairs) |
 | [2295-replace-elements-in-an-array](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/2295-replace-elements-in-an-array) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
@@ -60,6 +61,7 @@ This repository contains my LeetCode solutions, showcasing my problem-solving sk
 | [0071-simplify-path](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0071-simplify-path) |
 | [0072-edit-distance](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0072-edit-distance) |
 | [0076-minimum-window-substring](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0076-minimum-window-substring) |
+| [0079-word-search](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0079-word-search) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [3499-maximize-active-section-with-trade-i](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/3499-maximize-active-section-with-trade-i) |
 ## Hash Table
@@ -86,6 +88,7 @@ This repository contains my LeetCode solutions, showcasing my problem-solving sk
 | [0052-n-queens-ii](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0052-n-queens-ii) |
 | [0077-combinations](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0077-combinations) |
 | [0078-subsets](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0078-subsets) |
+| [0079-word-search](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0079-word-search) |
 ## Matrix
 |  |
 | ------- |
@@ -97,6 +100,7 @@ This repository contains my LeetCode solutions, showcasing my problem-solving sk
 | [0064-minimum-path-sum](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0064-minimum-path-sum) |
 | [0073-set-matrix-zeroes](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0073-set-matrix-zeroes) |
 | [0074-search-a-2d-matrix](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0074-search-a-2d-matrix) |
+| [0079-word-search](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0079-word-search) |
 ## Algorithm X
 |  |
 | ------- |
@@ -128,6 +132,7 @@ This repository contains my LeetCode solutions, showcasing my problem-solving sk
 ## Depth-First Search
 |  |
 | ------- |
+| [0079-word-search](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0079-word-search) |
 | [2097-valid-arrangement-of-pairs](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/2097-valid-arrangement-of-pairs) |
 ## Graph Theory
 |  |
