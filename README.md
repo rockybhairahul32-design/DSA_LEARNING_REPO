@@ -23,6 +23,7 @@ This repository contains my LeetCode solutions, showcasing my problem-solving sk
 | [0054-spiral-matrix](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0054-spiral-matrix) |
 | [0055-jump-game](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0055-jump-game) |
 | [0056-merge-intervals](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0056-merge-intervals) |
+| [0057-insert-interval](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0057-insert-interval) |
 | [2097-valid-arrangement-of-pairs](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/2097-valid-arrangement-of-pairs) |
 | [2295-replace-elements-in-an-array](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/2295-replace-elements-in-an-array) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
