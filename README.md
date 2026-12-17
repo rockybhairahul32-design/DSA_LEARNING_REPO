@@ -130,6 +130,7 @@ This repository contains my LeetCode solutions, showcasing my problem-solving sk
 | [0013-roman-to-integer](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0013-roman-to-integer) |
 | [0050-powx-n](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0050-powx-n) |
 | [0060-permutation-sequence](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0060-permutation-sequence) |
+| [0062-unique-paths](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0062-unique-paths) |
 ## Linked List
 |  |
 | ------- |
@@ -150,6 +151,7 @@ This repository contains my LeetCode solutions, showcasing my problem-solving sk
 | [0044-wildcard-matching](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0044-wildcard-matching) |
 | [0053-maximum-subarray](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0053-maximum-subarray) |
 | [0055-jump-game](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0055-jump-game) |
+| [0062-unique-paths](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0062-unique-paths) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 ## Simulation
 |  |
@@ -185,4 +187,8 @@ This repository contains my LeetCode solutions, showcasing my problem-solving sk
 |  |
 | ------- |
 | [0056-merge-intervals](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0056-merge-intervals) |
+## Combinatorics
+|  |
+| ------- |
+| [0062-unique-paths](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0062-unique-paths) |
 <!---LeetCode Topics End-->
