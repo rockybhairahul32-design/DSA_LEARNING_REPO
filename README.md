@@ -32,6 +32,7 @@ This repository contains my LeetCode solutions, showcasing my problem-solving sk
 | [0073-set-matrix-zeroes](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0073-set-matrix-zeroes) |
 | [0074-search-a-2d-matrix](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0074-search-a-2d-matrix) |
 | [0075-sort-colors](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0075-sort-colors) |
+| [0078-subsets](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0078-subsets) |
 | [2097-valid-arrangement-of-pairs](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/2097-valid-arrangement-of-pairs) |
 | [2295-replace-elements-in-an-array](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/2295-replace-elements-in-an-array) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
@@ -84,6 +85,7 @@ This repository contains my LeetCode solutions, showcasing my problem-solving sk
 | [0051-n-queens](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0051-n-queens) |
 | [0052-n-queens-ii](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0052-n-queens-ii) |
 | [0077-combinations](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0077-combinations) |
+| [0078-subsets](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0078-subsets) |
 ## Matrix
 |  |
 | ------- |
@@ -232,6 +234,7 @@ This repository contains my LeetCode solutions, showcasing my problem-solving sk
 |  |
 | ------- |
 | [0067-add-binary](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0067-add-binary) |
+| [0078-subsets](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0078-subsets) |
 ## Newton's Method
 |  |
 | ------- |
