@@ -46,6 +46,7 @@ This repository contains my LeetCode solutions, showcasing my problem-solving sk
 | [0038-count-and-say](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0038-count-and-say) |
 | [0044-wildcard-matching](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0044-wildcard-matching) |
 | [0049-group-anagrams](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0049-group-anagrams) |
+| [0065-valid-number](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0065-valid-number) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [3499-maximize-active-section-with-trade-i](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/3499-maximize-active-section-with-trade-i) |
 ## Hash Table
