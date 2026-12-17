@@ -31,6 +31,7 @@ This repository contains my LeetCode solutions, showcasing my problem-solving sk
 | [0068-text-justification](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0068-text-justification) |
 | [0073-set-matrix-zeroes](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0073-set-matrix-zeroes) |
 | [0074-search-a-2d-matrix](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0074-search-a-2d-matrix) |
+| [0075-sort-colors](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0075-sort-colors) |
 | [2097-valid-arrangement-of-pairs](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/2097-valid-arrangement-of-pairs) |
 | [2295-replace-elements-in-an-array](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/2295-replace-elements-in-an-array) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
@@ -193,6 +194,7 @@ This repository contains my LeetCode solutions, showcasing my problem-solving sk
 | ------- |
 | [0042-trapping-rain-water](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0042-trapping-rain-water) |
 | [0061-rotate-list](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0061-rotate-list) |
+| [0075-sort-colors](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0075-sort-colors) |
 ## Monotonic Stack
 |  |
 | ------- |
@@ -203,6 +205,7 @@ This repository contains my LeetCode solutions, showcasing my problem-solving sk
 | [0047-permutations-ii](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0047-permutations-ii) |
 | [0049-group-anagrams](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0049-group-anagrams) |
 | [0056-merge-intervals](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0056-merge-intervals) |
+| [0075-sort-colors](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0075-sort-colors) |
 ## Enumeration
 |  |
 | ------- |
@@ -216,6 +219,7 @@ This repository contains my LeetCode solutions, showcasing my problem-solving sk
 |  |
 | ------- |
 | [0056-merge-intervals](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0056-merge-intervals) |
+| [0075-sort-colors](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0075-sort-colors) |
 ## Combinatorics
 |  |
 | ------- |
@@ -232,4 +236,8 @@ This repository contains my LeetCode solutions, showcasing my problem-solving sk
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0070-climbing-stairs) |
+## Bubble Sort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0075-sort-colors) |
 <!---LeetCode Topics End-->
