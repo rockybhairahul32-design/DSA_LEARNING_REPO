@@ -26,6 +26,7 @@ This repository contains my LeetCode solutions, showcasing my problem-solving sk
 | [0057-insert-interval](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0057-insert-interval) |
 | [0059-spiral-matrix-ii](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0059-spiral-matrix-ii) |
 | [0063-unique-paths-ii](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0063-unique-paths-ii) |
+| [0064-minimum-path-sum](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0064-minimum-path-sum) |
 | [2097-valid-arrangement-of-pairs](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/2097-valid-arrangement-of-pairs) |
 | [2295-replace-elements-in-an-array](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/2295-replace-elements-in-an-array) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
@@ -75,6 +76,7 @@ This repository contains my LeetCode solutions, showcasing my problem-solving sk
 | [0054-spiral-matrix](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0054-spiral-matrix) |
 | [0059-spiral-matrix-ii](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0059-spiral-matrix-ii) |
 | [0063-unique-paths-ii](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0063-unique-paths-ii) |
+| [0064-minimum-path-sum](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0064-minimum-path-sum) |
 ## Algorithm X
 |  |
 | ------- |
@@ -155,6 +157,7 @@ This repository contains my LeetCode solutions, showcasing my problem-solving sk
 | [0055-jump-game](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0055-jump-game) |
 | [0062-unique-paths](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0062-unique-paths) |
 | [0063-unique-paths-ii](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0063-unique-paths-ii) |
+| [0064-minimum-path-sum](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0064-minimum-path-sum) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 ## Simulation
 |  |
