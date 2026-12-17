@@ -21,6 +21,7 @@ This repository contains my LeetCode solutions, showcasing my problem-solving sk
 | [0051-n-queens](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0051-n-queens) |
 | [0053-maximum-subarray](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0053-maximum-subarray) |
 | [0054-spiral-matrix](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0054-spiral-matrix) |
+| [0055-jump-game](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0055-jump-game) |
 | [2097-valid-arrangement-of-pairs](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/2097-valid-arrangement-of-pairs) |
 | [2295-replace-elements-in-an-array](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/2295-replace-elements-in-an-array) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
@@ -88,6 +89,7 @@ This repository contains my LeetCode solutions, showcasing my problem-solving sk
 |  |
 | ------- |
 | [0044-wildcard-matching](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0044-wildcard-matching) |
+| [0055-jump-game](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0055-jump-game) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 ## Bracket Sequences
 |  |
@@ -140,6 +142,7 @@ This repository contains my LeetCode solutions, showcasing my problem-solving sk
 | [0042-trapping-rain-water](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0042-trapping-rain-water) |
 | [0044-wildcard-matching](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0044-wildcard-matching) |
 | [0053-maximum-subarray](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0053-maximum-subarray) |
+| [0055-jump-game](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0055-jump-game) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 ## Simulation
 |  |
