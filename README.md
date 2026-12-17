@@ -28,6 +28,7 @@ This repository contains my LeetCode solutions, showcasing my problem-solving sk
 | [0063-unique-paths-ii](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0064-minimum-path-sum) |
 | [0066-plus-one](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0066-plus-one) |
+| [0068-text-justification](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0068-text-justification) |
 | [2097-valid-arrangement-of-pairs](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/2097-valid-arrangement-of-pairs) |
 | [2295-replace-elements-in-an-array](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/2295-replace-elements-in-an-array) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
@@ -49,6 +50,7 @@ This repository contains my LeetCode solutions, showcasing my problem-solving sk
 | [0049-group-anagrams](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0049-group-anagrams) |
 | [0065-valid-number](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0065-valid-number) |
 | [0067-add-binary](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0067-add-binary) |
+| [0068-text-justification](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0068-text-justification) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [3499-maximize-active-section-with-trade-i](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/3499-maximize-active-section-with-trade-i) |
 ## Hash Table
@@ -170,6 +172,7 @@ This repository contains my LeetCode solutions, showcasing my problem-solving sk
 | [0054-spiral-matrix](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0054-spiral-matrix) |
 | [0059-spiral-matrix-ii](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0059-spiral-matrix-ii) |
 | [0067-add-binary](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0067-add-binary) |
+| [0068-text-justification](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0068-text-justification) |
 | [2295-replace-elements-in-an-array](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/2295-replace-elements-in-an-array) |
 ## Two Pointers
 |  |
