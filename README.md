@@ -58,6 +58,7 @@ This repository contains my LeetCode solutions, showcasing my problem-solving sk
 | [0068-text-justification](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0068-text-justification) |
 | [0071-simplify-path](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0071-simplify-path) |
 | [0072-edit-distance](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0072-edit-distance) |
+| [0076-minimum-window-substring](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0076-minimum-window-substring) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [3499-maximize-active-section-with-trade-i](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/3499-maximize-active-section-with-trade-i) |
 ## Hash Table
@@ -70,6 +71,7 @@ This repository contains my LeetCode solutions, showcasing my problem-solving sk
 | [0041-first-missing-positive](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0041-first-missing-positive) |
 | [0049-group-anagrams](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0049-group-anagrams) |
 | [0073-set-matrix-zeroes](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0073-set-matrix-zeroes) |
+| [0076-minimum-window-substring](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0076-minimum-window-substring) |
 | [2295-replace-elements-in-an-array](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/2295-replace-elements-in-an-array) |
 ## Backtracking
 |  |
@@ -144,6 +146,7 @@ This repository contains my LeetCode solutions, showcasing my problem-solving sk
 |  |
 | ------- |
 | [0030-substring-with-concatenation-of-all-words](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0030-substring-with-concatenation-of-all-words) |
+| [0076-minimum-window-substring](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0076-minimum-window-substring) |
 ## Math
 |  |
 | ------- |
