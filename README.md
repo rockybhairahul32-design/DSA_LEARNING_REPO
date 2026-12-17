@@ -19,6 +19,7 @@ This repository contains my LeetCode solutions, showcasing my problem-solving sk
 | [0047-permutations-ii](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0047-permutations-ii) |
 | [0049-group-anagrams](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0049-group-anagrams) |
 | [0051-n-queens](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0051-n-queens) |
+| [0053-maximum-subarray](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0053-maximum-subarray) |
 | [2097-valid-arrangement-of-pairs](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/2097-valid-arrangement-of-pairs) |
 | [2295-replace-elements-in-an-array](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/2295-replace-elements-in-an-array) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
@@ -136,6 +137,7 @@ This repository contains my LeetCode solutions, showcasing my problem-solving sk
 | [0032-longest-valid-parentheses](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0032-longest-valid-parentheses) |
 | [0042-trapping-rain-water](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0042-trapping-rain-water) |
 | [0044-wildcard-matching](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0044-wildcard-matching) |
+| [0053-maximum-subarray](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0053-maximum-subarray) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 ## Simulation
 |  |
@@ -159,4 +161,8 @@ This repository contains my LeetCode solutions, showcasing my problem-solving sk
 | ------- |
 | [3499-maximize-active-section-with-trade-i](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/3499-maximize-active-section-with-trade-i) |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0053-maximum-subarray](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0053-maximum-subarray) |
 <!---LeetCode Topics End-->
