@@ -27,6 +27,7 @@ This repository contains my LeetCode solutions, showcasing my problem-solving sk
 | [0059-spiral-matrix-ii](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0059-spiral-matrix-ii) |
 | [0063-unique-paths-ii](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0064-minimum-path-sum) |
+| [0066-plus-one](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0066-plus-one) |
 | [2097-valid-arrangement-of-pairs](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/2097-valid-arrangement-of-pairs) |
 | [2295-replace-elements-in-an-array](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/2295-replace-elements-in-an-array) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
@@ -136,6 +137,7 @@ This repository contains my LeetCode solutions, showcasing my problem-solving sk
 | [0050-powx-n](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0050-powx-n) |
 | [0060-permutation-sequence](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0060-permutation-sequence) |
 | [0062-unique-paths](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0062-unique-paths) |
+| [0066-plus-one](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0066-plus-one) |
 ## Linked List
 |  |
 | ------- |
