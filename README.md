@@ -144,6 +144,7 @@ This repository contains my LeetCode solutions, showcasing my problem-solving sk
 | [0066-plus-one](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0066-plus-one) |
 | [0067-add-binary](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0067-add-binary) |
 | [0069-sqrtx](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0069-sqrtx) |
+| [0070-climbing-stairs](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0070-climbing-stairs) |
 ## Linked List
 |  |
 | ------- |
@@ -167,6 +168,7 @@ This repository contains my LeetCode solutions, showcasing my problem-solving sk
 | [0062-unique-paths](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0062-unique-paths) |
 | [0063-unique-paths-ii](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0064-minimum-path-sum) |
+| [0070-climbing-stairs](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0070-climbing-stairs) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 ## Simulation
 |  |
@@ -216,4 +218,8 @@ This repository contains my LeetCode solutions, showcasing my problem-solving sk
 |  |
 | ------- |
 | [0069-sqrtx](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0069-sqrtx) |
+## Memoization
+|  |
+| ------- |
+| [0070-climbing-stairs](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0070-climbing-stairs) |
 <!---LeetCode Topics End-->
