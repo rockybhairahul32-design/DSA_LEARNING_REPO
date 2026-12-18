@@ -35,6 +35,7 @@ This repository contains my LeetCode solutions, showcasing my problem-solving sk
 | [0078-subsets](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0078-subsets) |
 | [0079-word-search](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0079-word-search) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
+| [0081-search-in-rotated-sorted-array-ii](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [2097-valid-arrangement-of-pairs](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/2097-valid-arrangement-of-pairs) |
 | [2295-replace-elements-in-an-array](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/2295-replace-elements-in-an-array) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
@@ -48,6 +49,7 @@ This repository contains my LeetCode solutions, showcasing my problem-solving sk
 | [0035-search-insert-position](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0035-search-insert-position) |
 | [0069-sqrtx](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0069-sqrtx) |
 | [0074-search-a-2d-matrix](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0074-search-a-2d-matrix) |
+| [0081-search-in-rotated-sorted-array-ii](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0081-search-in-rotated-sorted-array-ii) |
 ## String
 |  |
 | ------- |
