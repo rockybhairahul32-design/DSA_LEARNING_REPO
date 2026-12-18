@@ -71,6 +71,7 @@ This repository contains my LeetCode solutions, showcasing my problem-solving sk
 | [0076-minimum-window-substring](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0076-minimum-window-substring) |
 | [0079-word-search](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0079-word-search) |
 | [0087-scramble-string](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0087-scramble-string) |
+| [0091-decode-ways](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0091-decode-ways) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [3499-maximize-active-section-with-trade-i](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/3499-maximize-active-section-with-trade-i) |
 ## Hash Table
@@ -211,6 +212,7 @@ This repository contains my LeetCode solutions, showcasing my problem-solving sk
 | [0072-edit-distance](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0072-edit-distance) |
 | [0085-maximal-rectangle](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0085-maximal-rectangle) |
 | [0087-scramble-string](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0087-scramble-string) |
+| [0091-decode-ways](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0091-decode-ways) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 ## Simulation
