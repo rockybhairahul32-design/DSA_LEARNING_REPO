@@ -153,6 +153,7 @@ This repository contains my LeetCode solutions, showcasing my problem-solving sk
 | ------- |
 | [0079-word-search](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0079-word-search) |
 | [0094-binary-tree-inorder-traversal](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0094-binary-tree-inorder-traversal) |
+| [0100-same-tree](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0100-same-tree) |
 | [2097-valid-arrangement-of-pairs](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/2097-valid-arrangement-of-pairs) |
 ## Graph Theory
 |  |
@@ -311,15 +312,21 @@ This repository contains my LeetCode solutions, showcasing my problem-solving sk
 | [0094-binary-tree-inorder-traversal](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0094-binary-tree-inorder-traversal) |
 | [0095-unique-binary-search-trees-ii](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0095-unique-binary-search-trees-ii) |
 | [0096-unique-binary-search-trees](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0096-unique-binary-search-trees) |
+| [0100-same-tree](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0100-same-tree) |
 ## Binary Tree
 |  |
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0094-binary-tree-inorder-traversal) |
 | [0095-unique-binary-search-trees-ii](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0095-unique-binary-search-trees-ii) |
 | [0096-unique-binary-search-trees](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0096-unique-binary-search-trees) |
+| [0100-same-tree](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0100-same-tree) |
 ## Binary Search Tree
 |  |
 | ------- |
 | [0095-unique-binary-search-trees-ii](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0095-unique-binary-search-trees-ii) |
 | [0096-unique-binary-search-trees](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0096-unique-binary-search-trees) |
+## Breadth-First Search
+|  |
+| ------- |
+| [0100-same-tree](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0100-same-tree) |
 <!---LeetCode Topics End-->
