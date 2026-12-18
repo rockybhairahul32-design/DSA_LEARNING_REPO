@@ -39,6 +39,7 @@ This repository contains my LeetCode solutions, showcasing my problem-solving sk
 | [0084-largest-rectangle-in-histogram](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0084-largest-rectangle-in-histogram) |
 | [0085-maximal-rectangle](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0085-maximal-rectangle) |
 | [0088-merge-sorted-array](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0088-merge-sorted-array) |
+| [0090-subsets-ii](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0090-subsets-ii) |
 | [2097-valid-arrangement-of-pairs](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/2097-valid-arrangement-of-pairs) |
 | [2295-replace-elements-in-an-array](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/2295-replace-elements-in-an-array) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
@@ -98,6 +99,7 @@ This repository contains my LeetCode solutions, showcasing my problem-solving sk
 | [0078-subsets](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0078-subsets) |
 | [0079-word-search](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0079-word-search) |
 | [0089-gray-code](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0089-gray-code) |
+| [0090-subsets-ii](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0090-subsets-ii) |
 ## Matrix
 |  |
 | ------- |
@@ -267,6 +269,7 @@ This repository contains my LeetCode solutions, showcasing my problem-solving sk
 | [0067-add-binary](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0067-add-binary) |
 | [0078-subsets](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0078-subsets) |
 | [0089-gray-code](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0089-gray-code) |
+| [0090-subsets-ii](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0090-subsets-ii) |
 ## Newton's Method
 |  |
 | ------- |
