@@ -134,6 +134,7 @@ This repository contains my LeetCode solutions, showcasing my problem-solving sk
 | [0071-simplify-path](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0071-simplify-path) |
 | [0084-largest-rectangle-in-histogram](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0084-largest-rectangle-in-histogram) |
 | [0085-maximal-rectangle](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0085-maximal-rectangle) |
+| [0094-binary-tree-inorder-traversal](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0094-binary-tree-inorder-traversal) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 ## Greedy
 |  |
@@ -150,6 +151,7 @@ This repository contains my LeetCode solutions, showcasing my problem-solving sk
 |  |
 | ------- |
 | [0079-word-search](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0079-word-search) |
+| [0094-binary-tree-inorder-traversal](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0094-binary-tree-inorder-traversal) |
 | [2097-valid-arrangement-of-pairs](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/2097-valid-arrangement-of-pairs) |
 ## Graph Theory
 |  |
@@ -299,4 +301,12 @@ This repository contains my LeetCode solutions, showcasing my problem-solving sk
 |  |
 | ------- |
 | [0084-largest-rectangle-in-histogram](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0084-largest-rectangle-in-histogram) |
+## Tree
+|  |
+| ------- |
+| [0094-binary-tree-inorder-traversal](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0094-binary-tree-inorder-traversal) |
+## Binary Tree
+|  |
+| ------- |
+| [0094-binary-tree-inorder-traversal](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0094-binary-tree-inorder-traversal) |
 <!---LeetCode Topics End-->
