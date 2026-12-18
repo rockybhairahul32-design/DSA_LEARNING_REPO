@@ -72,6 +72,7 @@ This repository contains my LeetCode solutions, showcasing my problem-solving sk
 | [0079-word-search](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0079-word-search) |
 | [0087-scramble-string](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0087-scramble-string) |
 | [0091-decode-ways](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0091-decode-ways) |
+| [0093-restore-ip-addresses](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0093-restore-ip-addresses) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [3499-maximize-active-section-with-trade-i](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/3499-maximize-active-section-with-trade-i) |
 ## Hash Table
@@ -101,6 +102,7 @@ This repository contains my LeetCode solutions, showcasing my problem-solving sk
 | [0079-word-search](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0079-word-search) |
 | [0089-gray-code](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0089-gray-code) |
 | [0090-subsets-ii](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0090-subsets-ii) |
+| [0093-restore-ip-addresses](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0093-restore-ip-addresses) |
 ## Matrix
 |  |
 | ------- |
