@@ -38,6 +38,7 @@ This repository contains my LeetCode solutions, showcasing my problem-solving sk
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0084-largest-rectangle-in-histogram](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0084-largest-rectangle-in-histogram) |
 | [0085-maximal-rectangle](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0085-maximal-rectangle) |
+| [0088-merge-sorted-array](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0088-merge-sorted-array) |
 | [2097-valid-arrangement-of-pairs](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/2097-valid-arrangement-of-pairs) |
 | [2295-replace-elements-in-an-array](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/2295-replace-elements-in-an-array) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
@@ -225,6 +226,7 @@ This repository contains my LeetCode solutions, showcasing my problem-solving sk
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0082-remove-duplicates-from-sorted-list-ii](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0082-remove-duplicates-from-sorted-list-ii) |
 | [0086-partition-list](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0086-partition-list) |
+| [0088-merge-sorted-array](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0088-merge-sorted-array) |
 ## Monotonic Stack
 |  |
 | ------- |
@@ -238,6 +240,7 @@ This repository contains my LeetCode solutions, showcasing my problem-solving sk
 | [0049-group-anagrams](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0049-group-anagrams) |
 | [0056-merge-intervals](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0056-merge-intervals) |
 | [0075-sort-colors](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0075-sort-colors) |
+| [0088-merge-sorted-array](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0088-merge-sorted-array) |
 ## Enumeration
 |  |
 | ------- |
