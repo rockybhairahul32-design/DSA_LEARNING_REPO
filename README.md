@@ -36,6 +36,7 @@ This repository contains my LeetCode solutions, showcasing my problem-solving sk
 | [0079-word-search](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0079-word-search) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0081-search-in-rotated-sorted-array-ii) |
+| [0084-largest-rectangle-in-histogram](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0084-largest-rectangle-in-histogram) |
 | [2097-valid-arrangement-of-pairs](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/2097-valid-arrangement-of-pairs) |
 | [2295-replace-elements-in-an-array](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/2295-replace-elements-in-an-array) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
@@ -121,6 +122,7 @@ This repository contains my LeetCode solutions, showcasing my problem-solving sk
 | [0032-longest-valid-parentheses](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0032-longest-valid-parentheses) |
 | [0042-trapping-rain-water](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0042-trapping-rain-water) |
 | [0071-simplify-path](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0071-simplify-path) |
+| [0084-largest-rectangle-in-histogram](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0084-largest-rectangle-in-histogram) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 ## Greedy
 |  |
@@ -219,6 +221,7 @@ This repository contains my LeetCode solutions, showcasing my problem-solving sk
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0042-trapping-rain-water) |
+| [0084-largest-rectangle-in-histogram](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0084-largest-rectangle-in-histogram) |
 ## Sorting
 |  |
 | ------- |
@@ -269,4 +272,8 @@ This repository contains my LeetCode solutions, showcasing my problem-solving sk
 |  |
 | ------- |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+## Range Minimum/Maximum Query
+|  |
+| ------- |
+| [0084-largest-rectangle-in-histogram](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0084-largest-rectangle-in-histogram) |
 <!---LeetCode Topics End-->
