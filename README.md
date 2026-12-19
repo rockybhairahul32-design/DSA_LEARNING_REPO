@@ -40,6 +40,7 @@ This repository contains my LeetCode solutions, showcasing my problem-solving sk
 | [0085-maximal-rectangle](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0085-maximal-rectangle) |
 | [0088-merge-sorted-array](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0088-merge-sorted-array) |
 | [0090-subsets-ii](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0090-subsets-ii) |
+| [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2097-valid-arrangement-of-pairs](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/2097-valid-arrangement-of-pairs) |
 | [2295-replace-elements-in-an-array](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/2295-replace-elements-in-an-array) |
@@ -89,6 +90,7 @@ This repository contains my LeetCode solutions, showcasing my problem-solving sk
 | [0049-group-anagrams](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0049-group-anagrams) |
 | [0073-set-matrix-zeroes](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0073-set-matrix-zeroes) |
 | [0076-minimum-window-substring](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0076-minimum-window-substring) |
+| [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [2295-replace-elements-in-an-array](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/2295-replace-elements-in-an-array) |
 ## Backtracking
 |  |
@@ -275,6 +277,7 @@ This repository contains my LeetCode solutions, showcasing my problem-solving sk
 |  |
 | ------- |
 | [0053-maximum-subarray](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0053-maximum-subarray) |
+| [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 ## Quicksort
 |  |
 | ------- |
@@ -328,6 +331,7 @@ This repository contains my LeetCode solutions, showcasing my problem-solving sk
 | [0102-binary-tree-level-order-traversal](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0102-binary-tree-level-order-traversal) |
 | [0103-binary-tree-zigzag-level-order-traversal](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0103-binary-tree-zigzag-level-order-traversal) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0104-maximum-depth-of-binary-tree) |
+| [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 ## Binary Tree
 |  |
 | ------- |
@@ -341,6 +345,7 @@ This repository contains my LeetCode solutions, showcasing my problem-solving sk
 | [0102-binary-tree-level-order-traversal](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0102-binary-tree-level-order-traversal) |
 | [0103-binary-tree-zigzag-level-order-traversal](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0103-binary-tree-zigzag-level-order-traversal) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0104-maximum-depth-of-binary-tree) |
+| [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 ## Binary Search Tree
 |  |
 | ------- |
