@@ -208,6 +208,7 @@ This repository contains my LeetCode solutions, showcasing my problem-solving sk
 | [0083-remove-duplicates-from-sorted-list](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0083-remove-duplicates-from-sorted-list) |
 | [0086-partition-list](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0086-partition-list) |
 | [0092-reverse-linked-list-ii](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0092-reverse-linked-list-ii) |
+| [0109-convert-sorted-list-to-binary-search-tree](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0109-convert-sorted-list-to-binary-search-tree) |
 ## Recursion
 |  |
 | ------- |
@@ -280,6 +281,7 @@ This repository contains my LeetCode solutions, showcasing my problem-solving sk
 | [0053-maximum-subarray](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0053-maximum-subarray) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
+| [0109-convert-sorted-list-to-binary-search-tree](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0109-convert-sorted-list-to-binary-search-tree) |
 ## Quicksort
 |  |
 | ------- |
@@ -336,6 +338,7 @@ This repository contains my LeetCode solutions, showcasing my problem-solving sk
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0107-binary-tree-level-order-traversal-ii](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0107-binary-tree-level-order-traversal-ii) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
+| [0109-convert-sorted-list-to-binary-search-tree](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0109-convert-sorted-list-to-binary-search-tree) |
 ## Binary Tree
 |  |
 | ------- |
@@ -352,6 +355,7 @@ This repository contains my LeetCode solutions, showcasing my problem-solving sk
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0107-binary-tree-level-order-traversal-ii](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0107-binary-tree-level-order-traversal-ii) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
+| [0109-convert-sorted-list-to-binary-search-tree](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0109-convert-sorted-list-to-binary-search-tree) |
 ## Binary Search Tree
 |  |
 | ------- |
@@ -360,6 +364,7 @@ This repository contains my LeetCode solutions, showcasing my problem-solving sk
 | [0098-validate-binary-search-tree](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0098-validate-binary-search-tree) |
 | [0099-recover-binary-search-tree](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0099-recover-binary-search-tree) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
+| [0109-convert-sorted-list-to-binary-search-tree](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0109-convert-sorted-list-to-binary-search-tree) |
 ## Breadth-First Search
 |  |
 | ------- |
