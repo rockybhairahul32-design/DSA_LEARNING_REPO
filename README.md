@@ -42,6 +42,7 @@ This repository contains my LeetCode solutions, showcasing my problem-solving sk
 | [0090-subsets-ii](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0090-subsets-ii) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
+| [0118-pascals-triangle](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0118-pascals-triangle) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2097-valid-arrangement-of-pairs](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/2097-valid-arrangement-of-pairs) |
 | [2295-replace-elements-in-an-array](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/2295-replace-elements-in-an-array) |
@@ -249,6 +250,7 @@ This repository contains my LeetCode solutions, showcasing my problem-solving sk
 | [0096-unique-binary-search-trees](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0096-unique-binary-search-trees) |
 | [0097-interleaving-string](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0097-interleaving-string) |
 | [0115-distinct-subsequences](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0115-distinct-subsequences) |
+| [0118-pascals-triangle](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0118-pascals-triangle) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 ## Simulation
