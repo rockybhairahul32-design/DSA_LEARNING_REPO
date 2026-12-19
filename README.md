@@ -40,6 +40,7 @@ This repository contains my LeetCode solutions, showcasing my problem-solving sk
 | [0085-maximal-rectangle](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0085-maximal-rectangle) |
 | [0088-merge-sorted-array](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0088-merge-sorted-array) |
 | [0090-subsets-ii](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0090-subsets-ii) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2097-valid-arrangement-of-pairs](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/2097-valid-arrangement-of-pairs) |
 | [2295-replace-elements-in-an-array](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/2295-replace-elements-in-an-array) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
@@ -75,6 +76,7 @@ This repository contains my LeetCode solutions, showcasing my problem-solving sk
 | [0093-restore-ip-addresses](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0093-restore-ip-addresses) |
 | [0097-interleaving-string](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0097-interleaving-string) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0921-minimum-add-to-make-parentheses-valid) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [3499-maximize-active-section-with-trade-i](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/3499-maximize-active-section-with-trade-i) |
 ## Hash Table
 |  |
@@ -248,6 +250,7 @@ This repository contains my LeetCode solutions, showcasing my problem-solving sk
 | [0082-remove-duplicates-from-sorted-list-ii](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0082-remove-duplicates-from-sorted-list-ii) |
 | [0086-partition-list](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0086-partition-list) |
 | [0088-merge-sorted-array](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0088-merge-sorted-array) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 ## Monotonic Stack
 |  |
 | ------- |
