@@ -44,6 +44,7 @@ This repository contains my LeetCode solutions, showcasing my problem-solving sk
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0118-pascals-triangle](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0118-pascals-triangle) |
 | [0119-pascals-triangle-ii](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0119-pascals-triangle-ii) |
+| [0120-triangle](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0120-triangle) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2097-valid-arrangement-of-pairs](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/2097-valid-arrangement-of-pairs) |
 | [2295-replace-elements-in-an-array](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/2295-replace-elements-in-an-array) |
@@ -253,6 +254,7 @@ This repository contains my LeetCode solutions, showcasing my problem-solving sk
 | [0115-distinct-subsequences](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0115-distinct-subsequences) |
 | [0118-pascals-triangle](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0118-pascals-triangle) |
 | [0119-pascals-triangle-ii](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0119-pascals-triangle-ii) |
+| [0120-triangle](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0120-triangle) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 ## Simulation
