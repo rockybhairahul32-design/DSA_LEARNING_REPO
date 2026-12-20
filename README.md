@@ -84,6 +84,7 @@ This repository contains my LeetCode solutions, showcasing my problem-solving sk
 | [0093-restore-ip-addresses](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0093-restore-ip-addresses) |
 | [0097-interleaving-string](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0097-interleaving-string) |
 | [0115-distinct-subsequences](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0115-distinct-subsequences) |
+| [0127-word-ladder](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0127-word-ladder) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [3499-maximize-active-section-with-trade-i](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/3499-maximize-active-section-with-trade-i) |
@@ -99,6 +100,7 @@ This repository contains my LeetCode solutions, showcasing my problem-solving sk
 | [0073-set-matrix-zeroes](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0073-set-matrix-zeroes) |
 | [0076-minimum-window-substring](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0076-minimum-window-substring) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
+| [0127-word-ladder](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0127-word-ladder) |
 | [2295-replace-elements-in-an-array](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/2295-replace-elements-in-an-array) |
 ## Backtracking
 |  |
@@ -423,8 +425,13 @@ This repository contains my LeetCode solutions, showcasing my problem-solving sk
 | [0112-path-sum](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0112-path-sum) |
 | [0116-populating-next-right-pointers-in-each-node](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0116-populating-next-right-pointers-in-each-node) |
 | [0117-populating-next-right-pointers-in-each-node-ii](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0117-populating-next-right-pointers-in-each-node-ii) |
+| [0127-word-ladder](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0127-word-ladder) |
 ## DP on Trees
 |  |
 | ------- |
 | [0124-binary-tree-maximum-path-sum](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0124-binary-tree-maximum-path-sum) |
+## Bidirectional Search
+|  |
+| ------- |
+| [0127-word-ladder](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0127-word-ladder) |
 <!---LeetCode Topics End-->
