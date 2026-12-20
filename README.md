@@ -181,6 +181,7 @@ This repository contains my LeetCode solutions, showcasing my problem-solving sk
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0114-flatten-binary-tree-to-linked-list) |
 | [0116-populating-next-right-pointers-in-each-node](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0116-populating-next-right-pointers-in-each-node) |
 | [0117-populating-next-right-pointers-in-each-node-ii](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0117-populating-next-right-pointers-in-each-node-ii) |
+| [0124-binary-tree-maximum-path-sum](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0124-binary-tree-maximum-path-sum) |
 | [2097-valid-arrangement-of-pairs](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/2097-valid-arrangement-of-pairs) |
 ## Graph Theory
 |  |
@@ -261,6 +262,7 @@ This repository contains my LeetCode solutions, showcasing my problem-solving sk
 | [0120-triangle](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0120-triangle) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0123-best-time-to-buy-and-sell-stock-iii](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0123-best-time-to-buy-and-sell-stock-iii) |
+| [0124-binary-tree-maximum-path-sum](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0124-binary-tree-maximum-path-sum) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 ## Simulation
@@ -373,6 +375,7 @@ This repository contains my LeetCode solutions, showcasing my problem-solving sk
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0114-flatten-binary-tree-to-linked-list) |
 | [0116-populating-next-right-pointers-in-each-node](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0116-populating-next-right-pointers-in-each-node) |
 | [0117-populating-next-right-pointers-in-each-node-ii](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0117-populating-next-right-pointers-in-each-node-ii) |
+| [0124-binary-tree-maximum-path-sum](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0124-binary-tree-maximum-path-sum) |
 ## Binary Tree
 |  |
 | ------- |
@@ -397,6 +400,7 @@ This repository contains my LeetCode solutions, showcasing my problem-solving sk
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0114-flatten-binary-tree-to-linked-list) |
 | [0116-populating-next-right-pointers-in-each-node](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0116-populating-next-right-pointers-in-each-node) |
 | [0117-populating-next-right-pointers-in-each-node-ii](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0117-populating-next-right-pointers-in-each-node-ii) |
+| [0124-binary-tree-maximum-path-sum](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0124-binary-tree-maximum-path-sum) |
 ## Binary Search Tree
 |  |
 | ------- |
@@ -419,4 +423,8 @@ This repository contains my LeetCode solutions, showcasing my problem-solving sk
 | [0112-path-sum](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0112-path-sum) |
 | [0116-populating-next-right-pointers-in-each-node](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0116-populating-next-right-pointers-in-each-node) |
 | [0117-populating-next-right-pointers-in-each-node-ii](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0117-populating-next-right-pointers-in-each-node-ii) |
+## DP on Trees
+|  |
+| ------- |
+| [0124-binary-tree-maximum-path-sum](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0124-binary-tree-maximum-path-sum) |
 <!---LeetCode Topics End-->
