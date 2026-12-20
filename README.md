@@ -104,6 +104,7 @@ This repository contains my LeetCode solutions, showcasing my problem-solving sk
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0127-word-ladder](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0127-word-ladder) |
 | [0128-longest-consecutive-sequence](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0128-longest-consecutive-sequence) |
+| [0133-clone-graph](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0133-clone-graph) |
 | [2295-replace-elements-in-an-array](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/2295-replace-elements-in-an-array) |
 ## Backtracking
 |  |
@@ -189,10 +190,12 @@ This repository contains my LeetCode solutions, showcasing my problem-solving sk
 | [0117-populating-next-right-pointers-in-each-node-ii](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0117-populating-next-right-pointers-in-each-node-ii) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0129-sum-root-to-leaf-numbers](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0129-sum-root-to-leaf-numbers) |
+| [0133-clone-graph](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0133-clone-graph) |
 | [2097-valid-arrangement-of-pairs](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/2097-valid-arrangement-of-pairs) |
 ## Graph Theory
 |  |
 | ------- |
+| [0133-clone-graph](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0133-clone-graph) |
 | [2097-valid-arrangement-of-pairs](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/2097-valid-arrangement-of-pairs) |
 ## Eulerian Circuit
 |  |
@@ -434,6 +437,7 @@ This repository contains my LeetCode solutions, showcasing my problem-solving sk
 | [0116-populating-next-right-pointers-in-each-node](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0116-populating-next-right-pointers-in-each-node) |
 | [0117-populating-next-right-pointers-in-each-node-ii](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0117-populating-next-right-pointers-in-each-node-ii) |
 | [0127-word-ladder](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0127-word-ladder) |
+| [0133-clone-graph](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0133-clone-graph) |
 ## DP on Trees
 |  |
 | ------- |
