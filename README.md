@@ -86,6 +86,7 @@ This repository contains my LeetCode solutions, showcasing my problem-solving sk
 | [0097-interleaving-string](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0097-interleaving-string) |
 | [0115-distinct-subsequences](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0115-distinct-subsequences) |
 | [0127-word-ladder](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0127-word-ladder) |
+| [0131-palindrome-partitioning](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0131-palindrome-partitioning) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [3499-maximize-active-section-with-trade-i](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/3499-maximize-active-section-with-trade-i) |
@@ -122,6 +123,7 @@ This repository contains my LeetCode solutions, showcasing my problem-solving sk
 | [0093-restore-ip-addresses](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0093-restore-ip-addresses) |
 | [0095-unique-binary-search-trees-ii](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0095-unique-binary-search-trees-ii) |
 | [0113-path-sum-ii](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0113-path-sum-ii) |
+| [0131-palindrome-partitioning](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0131-palindrome-partitioning) |
 ## Matrix
 |  |
 | ------- |
@@ -268,6 +270,7 @@ This repository contains my LeetCode solutions, showcasing my problem-solving sk
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0123-best-time-to-buy-and-sell-stock-iii](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0123-best-time-to-buy-and-sell-stock-iii) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0124-binary-tree-maximum-path-sum) |
+| [0131-palindrome-partitioning](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0131-palindrome-partitioning) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 ## Simulation
