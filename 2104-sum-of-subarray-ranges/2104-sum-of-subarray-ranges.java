@@ -4,29 +4,37 @@ import java.util.Deque;
 class Solution {
     public long subArrayRanges(int[] nums) {
         int n = nums.length;
-        long ans = 0;
-        Deque<Integer> minStack = new ArrayDeque<>();
-        Deque<Integer> maxStack = new ArrayDeque<>();
+        long sumMax = 0;
+        long sumMin = 0;
 
+        Deque<Integer> stack = new ArrayDeque<>();
+
+        // Contribution as subarray minimum
         for (int i = 0; i <= n; i++) {
-            int currMin = (i == n) ? Integer.MIN_VALUE : nums[i];
-            int currMax = (i == n) ? Integer.MAX_VALUE : nums[i];
-
-            while (!minStack.isEmpty() && nums[minStack.peek()] >= currMin) {
-                int mid = minStack.pop();
-                int left = minStack.isEmpty() ? -1 : minStack.peek();
-                ans -= (long) nums[mid] * (mid - left) * (i - mid);
+            int cur = (i == n) ? Integer.MIN_VALUE : nums[i];
+            while (!stack.isEmpty() && nums[stack.peek()] >= cur) {
+                int mid = stack.pop();
+                int left = stack.isEmpty() ? -1 : stack.peek();
+                long count = (long) (mid - left) * (i - mid);
+                sumMin += (long) nums[mid] * count;
             }
-            minStack.push(i);
-
-            while (!maxStack.isEmpty() && nums[maxStack.peek()] <= currMax) {
-                int mid = maxStack.pop();
-                int left = maxStack.isEmpty() ? -1 : maxStack.peek();
-                ans += (long) nums[mid] * (mid - left) * (i - mid);
-            }
-            maxStack.push(i);
+            stack.push(i);
         }
 
-        return ans;
+        stack.clear();
+
+        // Contribution as subarray maximum
+        for (int i = 0; i <= n; i++) {
+            int cur = (i == n) ? Integer.MAX_VALUE : nums[i];
+            while (!stack.isEmpty() && nums[stack.peek()] <= cur) {
+                int mid = stack.pop();
+                int left = stack.isEmpty() ? -1 : stack.peek();
+                long count = (long) (mid - left) * (i - mid);
+                sumMax += (long) nums[mid] * count;
+            }
+            stack.push(i);
+        }
+
+        return sumMax - sumMin;
     }
 }
