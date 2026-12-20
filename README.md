@@ -48,6 +48,7 @@ This repository contains my LeetCode solutions, showcasing my problem-solving sk
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2097-valid-arrangement-of-pairs](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/2097-valid-arrangement-of-pairs) |
+| [2104-sum-of-subarray-ranges](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/2104-sum-of-subarray-ranges) |
 | [2295-replace-elements-in-an-array](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/2295-replace-elements-in-an-array) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
@@ -150,6 +151,7 @@ This repository contains my LeetCode solutions, showcasing my problem-solving sk
 | [0094-binary-tree-inorder-traversal](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0094-binary-tree-inorder-traversal) |
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0114-flatten-binary-tree-to-linked-list) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0921-minimum-add-to-make-parentheses-valid) |
+| [2104-sum-of-subarray-ranges](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/2104-sum-of-subarray-ranges) |
 ## Greedy
 |  |
 | ------- |
@@ -284,6 +286,7 @@ This repository contains my LeetCode solutions, showcasing my problem-solving sk
 | [0042-trapping-rain-water](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0042-trapping-rain-water) |
 | [0084-largest-rectangle-in-histogram](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0084-largest-rectangle-in-histogram) |
 | [0085-maximal-rectangle](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0085-maximal-rectangle) |
+| [2104-sum-of-subarray-ranges](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/2104-sum-of-subarray-ranges) |
 ## Sorting
 |  |
 | ------- |
