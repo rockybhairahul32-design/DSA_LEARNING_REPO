@@ -107,6 +107,7 @@ This repository contains my LeetCode solutions, showcasing my problem-solving sk
 | [0127-word-ladder](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0127-word-ladder) |
 | [0128-longest-consecutive-sequence](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0128-longest-consecutive-sequence) |
 | [0133-clone-graph](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0133-clone-graph) |
+| [0142-linked-list-cycle-ii](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0142-linked-list-cycle-ii) |
 | [2295-replace-elements-in-an-array](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/2295-replace-elements-in-an-array) |
 ## Backtracking
 |  |
@@ -243,6 +244,7 @@ This repository contains my LeetCode solutions, showcasing my problem-solving sk
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0114-flatten-binary-tree-to-linked-list) |
 | [0116-populating-next-right-pointers-in-each-node](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0116-populating-next-right-pointers-in-each-node) |
 | [0117-populating-next-right-pointers-in-each-node-ii](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0117-populating-next-right-pointers-in-each-node-ii) |
+| [0142-linked-list-cycle-ii](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0142-linked-list-cycle-ii) |
 ## Recursion
 |  |
 | ------- |
@@ -298,6 +300,7 @@ This repository contains my LeetCode solutions, showcasing my problem-solving sk
 | [0082-remove-duplicates-from-sorted-list-ii](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0082-remove-duplicates-from-sorted-list-ii) |
 | [0086-partition-list](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0086-partition-list) |
 | [0088-merge-sorted-array](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0088-merge-sorted-array) |
+| [0142-linked-list-cycle-ii](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0142-linked-list-cycle-ii) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 ## Monotonic Stack
 |  |
@@ -454,4 +457,8 @@ This repository contains my LeetCode solutions, showcasing my problem-solving sk
 |  |
 | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0128-longest-consecutive-sequence) |
+## Floyd's Cycle Finding Algorithm
+|  |
+| ------- |
+| [0142-linked-list-cycle-ii](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0142-linked-list-cycle-ii) |
 <!---LeetCode Topics End-->
