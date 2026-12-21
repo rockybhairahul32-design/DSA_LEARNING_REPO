@@ -90,6 +90,7 @@ This repository contains my LeetCode solutions, showcasing my problem-solving sk
 | [0131-palindrome-partitioning](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0131-palindrome-partitioning) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [3499-maximize-active-section-with-trade-i](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/3499-maximize-active-section-with-trade-i) |
 ## Hash Table
 |  |
@@ -276,6 +277,7 @@ This repository contains my LeetCode solutions, showcasing my problem-solving sk
 | [0123-best-time-to-buy-and-sell-stock-iii](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0123-best-time-to-buy-and-sell-stock-iii) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0131-palindrome-partitioning](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0131-palindrome-partitioning) |
+| [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 ## Simulation
