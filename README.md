@@ -87,6 +87,7 @@ This repository contains my LeetCode solutions, showcasing my problem-solving sk
 | [0093-restore-ip-addresses](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0093-restore-ip-addresses) |
 | [0097-interleaving-string](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0097-interleaving-string) |
 | [0115-distinct-subsequences](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0115-distinct-subsequences) |
+| [0126-word-ladder-ii](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0126-word-ladder-ii) |
 | [0127-word-ladder](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0127-word-ladder) |
 | [0131-palindrome-partitioning](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0131-palindrome-partitioning) |
 | [0443-string-compression](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0443-string-compression) |
@@ -108,6 +109,7 @@ This repository contains my LeetCode solutions, showcasing my problem-solving sk
 | [0073-set-matrix-zeroes](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0073-set-matrix-zeroes) |
 | [0076-minimum-window-substring](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0076-minimum-window-substring) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
+| [0126-word-ladder-ii](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0126-word-ladder-ii) |
 | [0127-word-ladder](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0127-word-ladder) |
 | [0128-longest-consecutive-sequence](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0128-longest-consecutive-sequence) |
 | [0133-clone-graph](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0133-clone-graph) |
@@ -133,6 +135,7 @@ This repository contains my LeetCode solutions, showcasing my problem-solving sk
 | [0093-restore-ip-addresses](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0093-restore-ip-addresses) |
 | [0095-unique-binary-search-trees-ii](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0095-unique-binary-search-trees-ii) |
 | [0113-path-sum-ii](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0113-path-sum-ii) |
+| [0126-word-ladder-ii](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0126-word-ladder-ii) |
 | [0131-palindrome-partitioning](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0131-palindrome-partitioning) |
 ## Matrix
 |  |
@@ -455,6 +458,7 @@ This repository contains my LeetCode solutions, showcasing my problem-solving sk
 | [0112-path-sum](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0112-path-sum) |
 | [0116-populating-next-right-pointers-in-each-node](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0116-populating-next-right-pointers-in-each-node) |
 | [0117-populating-next-right-pointers-in-each-node-ii](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0117-populating-next-right-pointers-in-each-node-ii) |
+| [0126-word-ladder-ii](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0126-word-ladder-ii) |
 | [0127-word-ladder](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0127-word-ladder) |
 | [0133-clone-graph](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0133-clone-graph) |
 ## DP on Trees
@@ -464,6 +468,7 @@ This repository contains my LeetCode solutions, showcasing my problem-solving sk
 ## Bidirectional Search
 |  |
 | ------- |
+| [0126-word-ladder-ii](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0126-word-ladder-ii) |
 | [0127-word-ladder](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0127-word-ladder) |
 ## Union-Find
 |  |
