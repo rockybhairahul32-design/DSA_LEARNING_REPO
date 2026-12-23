@@ -50,6 +50,7 @@ This repository contains my LeetCode solutions, showcasing my problem-solving sk
 | [0123-best-time-to-buy-and-sell-stock-iii](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0123-best-time-to-buy-and-sell-stock-iii) |
 | [0128-longest-consecutive-sequence](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0128-longest-consecutive-sequence) |
 | [0134-gas-station](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0134-gas-station) |
+| [0137-single-number-ii](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0137-single-number-ii) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2097-valid-arrangement-of-pairs](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/2097-valid-arrangement-of-pairs) |
 | [2104-sum-of-subarray-ranges](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/2104-sum-of-subarray-ranges) |
@@ -360,6 +361,7 @@ This repository contains my LeetCode solutions, showcasing my problem-solving sk
 | [0078-subsets](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0078-subsets) |
 | [0089-gray-code](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0089-gray-code) |
 | [0090-subsets-ii](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0090-subsets-ii) |
+| [0137-single-number-ii](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0137-single-number-ii) |
 ## Newton's Method
 |  |
 | ------- |
