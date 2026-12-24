@@ -174,6 +174,7 @@ This repository contains my LeetCode solutions, showcasing my problem-solving sk
 | [0085-maximal-rectangle](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0085-maximal-rectangle) |
 | [0094-binary-tree-inorder-traversal](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0094-binary-tree-inorder-traversal) |
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0114-flatten-binary-tree-to-linked-list) |
+| [0144-binary-tree-preorder-traversal](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0144-binary-tree-preorder-traversal) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [2104-sum-of-subarray-ranges](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/2104-sum-of-subarray-ranges) |
 ## Greedy
@@ -210,6 +211,7 @@ This repository contains my LeetCode solutions, showcasing my problem-solving sk
 | [0124-binary-tree-maximum-path-sum](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0129-sum-root-to-leaf-numbers](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0129-sum-root-to-leaf-numbers) |
 | [0133-clone-graph](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0133-clone-graph) |
+| [0144-binary-tree-preorder-traversal](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0144-binary-tree-preorder-traversal) |
 | [2097-valid-arrangement-of-pairs](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/2097-valid-arrangement-of-pairs) |
 ## Graph Theory
 |  |
@@ -418,6 +420,7 @@ This repository contains my LeetCode solutions, showcasing my problem-solving sk
 | [0117-populating-next-right-pointers-in-each-node-ii](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0117-populating-next-right-pointers-in-each-node-ii) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0129-sum-root-to-leaf-numbers](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0129-sum-root-to-leaf-numbers) |
+| [0144-binary-tree-preorder-traversal](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0144-binary-tree-preorder-traversal) |
 ## Binary Tree
 |  |
 | ------- |
@@ -444,6 +447,7 @@ This repository contains my LeetCode solutions, showcasing my problem-solving sk
 | [0117-populating-next-right-pointers-in-each-node-ii](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0117-populating-next-right-pointers-in-each-node-ii) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0129-sum-root-to-leaf-numbers](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0129-sum-root-to-leaf-numbers) |
+| [0144-binary-tree-preorder-traversal](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0144-binary-tree-preorder-traversal) |
 ## Binary Search Tree
 |  |
 | ------- |
