@@ -243,6 +243,7 @@ This repository contains my LeetCode solutions, showcasing my problem-solving sk
 | [0070-climbing-stairs](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0070-climbing-stairs) |
 | [0089-gray-code](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0089-gray-code) |
 | [0096-unique-binary-search-trees](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0096-unique-binary-search-trees) |
+| [0319-bulb-switcher](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0319-bulb-switcher) |
 ## Linked List
 |  |
 | ------- |
@@ -484,4 +485,8 @@ This repository contains my LeetCode solutions, showcasing my problem-solving sk
 |  |
 | ------- |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
