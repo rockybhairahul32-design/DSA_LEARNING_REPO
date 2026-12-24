@@ -91,6 +91,7 @@ This repository contains my LeetCode solutions, showcasing my problem-solving sk
 | [0126-word-ladder-ii](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0126-word-ladder-ii) |
 | [0127-word-ladder](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0127-word-ladder) |
 | [0131-palindrome-partitioning](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0131-palindrome-partitioning) |
+| [0166-fraction-to-recurring-decimal](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0166-fraction-to-recurring-decimal) |
 | [0443-string-compression](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0443-string-compression) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/1961-check-if-string-is-a-prefix-of-array) |
@@ -115,6 +116,7 @@ This repository contains my LeetCode solutions, showcasing my problem-solving sk
 | [0128-longest-consecutive-sequence](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0128-longest-consecutive-sequence) |
 | [0133-clone-graph](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0133-clone-graph) |
 | [0142-linked-list-cycle-ii](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0142-linked-list-cycle-ii) |
+| [0166-fraction-to-recurring-decimal](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0166-fraction-to-recurring-decimal) |
 | [2262-total-appeal-of-a-string](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/2262-total-appeal-of-a-string) |
 | [2295-replace-elements-in-an-array](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/2295-replace-elements-in-an-array) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
@@ -243,6 +245,7 @@ This repository contains my LeetCode solutions, showcasing my problem-solving sk
 | [0070-climbing-stairs](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0070-climbing-stairs) |
 | [0089-gray-code](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0089-gray-code) |
 | [0096-unique-binary-search-trees](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0096-unique-binary-search-trees) |
+| [0166-fraction-to-recurring-decimal](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0166-fraction-to-recurring-decimal) |
 | [0319-bulb-switcher](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0319-bulb-switcher) |
 ## Linked List
 |  |
