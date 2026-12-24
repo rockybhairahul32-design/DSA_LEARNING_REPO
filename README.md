@@ -51,6 +51,7 @@ This repository contains my LeetCode solutions, showcasing my problem-solving sk
 | [0128-longest-consecutive-sequence](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0128-longest-consecutive-sequence) |
 | [0134-gas-station](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0134-gas-station) |
 | [0137-single-number-ii](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0137-single-number-ii) |
+| [0164-maximum-gap](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0164-maximum-gap) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2097-valid-arrangement-of-pairs](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/2097-valid-arrangement-of-pairs) |
 | [2104-sum-of-subarray-ranges](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/2104-sum-of-subarray-ranges) |
@@ -336,6 +337,7 @@ This repository contains my LeetCode solutions, showcasing my problem-solving sk
 | [0056-merge-intervals](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0056-merge-intervals) |
 | [0075-sort-colors](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0088-merge-sorted-array) |
+| [0164-maximum-gap](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0164-maximum-gap) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Enumeration
 |  |
@@ -492,4 +494,16 @@ This repository contains my LeetCode solutions, showcasing my problem-solving sk
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0319-bulb-switcher) |
+## Bucket Sort
+|  |
+| ------- |
+| [0164-maximum-gap](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0164-maximum-gap) |
+## Radix Sort
+|  |
+| ------- |
+| [0164-maximum-gap](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0164-maximum-gap) |
+## Pigeonhole Principle
+|  |
+| ------- |
+| [0164-maximum-gap](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0164-maximum-gap) |
 <!---LeetCode Topics End-->
