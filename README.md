@@ -53,6 +53,7 @@ This repository contains my LeetCode solutions, showcasing my problem-solving sk
 | [0137-single-number-ii](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0137-single-number-ii) |
 | [0149-max-points-on-a-line](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0149-max-points-on-a-line) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0150-evaluate-reverse-polish-notation) |
+| [0153-find-minimum-in-rotated-sorted-array](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0164-maximum-gap](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0164-maximum-gap) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2097-valid-arrangement-of-pairs](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/2097-valid-arrangement-of-pairs) |
@@ -70,6 +71,7 @@ This repository contains my LeetCode solutions, showcasing my problem-solving sk
 | [0069-sqrtx](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0069-sqrtx) |
 | [0074-search-a-2d-matrix](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0074-search-a-2d-matrix) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0081-search-in-rotated-sorted-array-ii) |
+| [0153-find-minimum-in-rotated-sorted-array](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 ## String
 |  |
 | ------- |
