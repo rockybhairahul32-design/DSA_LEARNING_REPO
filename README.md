@@ -213,6 +213,7 @@ This repository contains my LeetCode solutions, showcasing my problem-solving sk
 | [0129-sum-root-to-leaf-numbers](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0129-sum-root-to-leaf-numbers) |
 | [0133-clone-graph](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0133-clone-graph) |
 | [0144-binary-tree-preorder-traversal](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0144-binary-tree-preorder-traversal) |
+| [0672-bulb-switcher-ii](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0672-bulb-switcher-ii) |
 | [2097-valid-arrangement-of-pairs](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/2097-valid-arrangement-of-pairs) |
 ## Graph Theory
 |  |
@@ -251,6 +252,7 @@ This repository contains my LeetCode solutions, showcasing my problem-solving sk
 | [0096-unique-binary-search-trees](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0096-unique-binary-search-trees) |
 | [0166-fraction-to-recurring-decimal](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0166-fraction-to-recurring-decimal) |
 | [0319-bulb-switcher](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0319-bulb-switcher) |
+| [0672-bulb-switcher-ii](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0672-bulb-switcher-ii) |
 ## Linked List
 |  |
 | ------- |
@@ -372,6 +374,7 @@ This repository contains my LeetCode solutions, showcasing my problem-solving sk
 | [0089-gray-code](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0089-gray-code) |
 | [0090-subsets-ii](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0090-subsets-ii) |
 | [0137-single-number-ii](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0137-single-number-ii) |
+| [0672-bulb-switcher-ii](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0672-bulb-switcher-ii) |
 ## Newton's Method
 |  |
 | ------- |
@@ -475,6 +478,7 @@ This repository contains my LeetCode solutions, showcasing my problem-solving sk
 | [0126-word-ladder-ii](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0126-word-ladder-ii) |
 | [0127-word-ladder](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0127-word-ladder) |
 | [0133-clone-graph](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0133-clone-graph) |
+| [0672-bulb-switcher-ii](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0672-bulb-switcher-ii) |
 ## DP on Trees
 |  |
 | ------- |
