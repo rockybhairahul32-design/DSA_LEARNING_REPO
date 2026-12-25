@@ -52,6 +52,7 @@ This repository contains my LeetCode solutions, showcasing my problem-solving sk
 | [0134-gas-station](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0134-gas-station) |
 | [0137-single-number-ii](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0137-single-number-ii) |
 | [0149-max-points-on-a-line](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0149-max-points-on-a-line) |
+| [0150-evaluate-reverse-polish-notation](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0164-maximum-gap](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0164-maximum-gap) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2097-valid-arrangement-of-pairs](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/2097-valid-arrangement-of-pairs) |
@@ -178,6 +179,7 @@ This repository contains my LeetCode solutions, showcasing my problem-solving sk
 | [0094-binary-tree-inorder-traversal](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0094-binary-tree-inorder-traversal) |
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0114-flatten-binary-tree-to-linked-list) |
 | [0144-binary-tree-preorder-traversal](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0144-binary-tree-preorder-traversal) |
+| [0150-evaluate-reverse-polish-notation](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [2104-sum-of-subarray-ranges](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/2104-sum-of-subarray-ranges) |
 ## Greedy
@@ -253,6 +255,7 @@ This repository contains my LeetCode solutions, showcasing my problem-solving sk
 | [0089-gray-code](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0089-gray-code) |
 | [0096-unique-binary-search-trees](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0096-unique-binary-search-trees) |
 | [0149-max-points-on-a-line](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0149-max-points-on-a-line) |
+| [0150-evaluate-reverse-polish-notation](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0166-fraction-to-recurring-decimal](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0166-fraction-to-recurring-decimal) |
 | [0319-bulb-switcher](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0319-bulb-switcher) |
 | [0672-bulb-switcher-ii](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0672-bulb-switcher-ii) |
