@@ -182,6 +182,7 @@ This repository contains my LeetCode solutions, showcasing my problem-solving sk
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0114-flatten-binary-tree-to-linked-list) |
 | [0144-binary-tree-preorder-traversal](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0144-binary-tree-preorder-traversal) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0150-evaluate-reverse-polish-notation) |
+| [0155-min-stack](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0155-min-stack) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [2104-sum-of-subarray-ranges](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/2104-sum-of-subarray-ranges) |
 ## Greedy
@@ -528,6 +529,7 @@ This repository contains my LeetCode solutions, showcasing my problem-solving sk
 |  |
 | ------- |
 | [0146-lru-cache](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0146-lru-cache) |
+| [0155-min-stack](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0155-min-stack) |
 ## Doubly-Linked List
 |  |
 | ------- |
