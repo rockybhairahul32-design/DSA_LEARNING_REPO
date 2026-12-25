@@ -265,6 +265,7 @@ This repository contains my LeetCode solutions, showcasing my problem-solving sk
 | [0150-evaluate-reverse-polish-notation](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0166-fraction-to-recurring-decimal](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0166-fraction-to-recurring-decimal) |
 | [0168-excel-sheet-column-title](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0168-excel-sheet-column-title) |
+| [0172-factorial-trailing-zeroes](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0172-factorial-trailing-zeroes) |
 | [0319-bulb-switcher](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0319-bulb-switcher) |
 | [0672-bulb-switcher-ii](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0672-bulb-switcher-ii) |
 ## Linked List
