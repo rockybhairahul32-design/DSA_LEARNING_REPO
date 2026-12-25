@@ -51,6 +51,7 @@ This repository contains my LeetCode solutions, showcasing my problem-solving sk
 | [0128-longest-consecutive-sequence](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0128-longest-consecutive-sequence) |
 | [0134-gas-station](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0134-gas-station) |
 | [0137-single-number-ii](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0137-single-number-ii) |
+| [0149-max-points-on-a-line](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0149-max-points-on-a-line) |
 | [0164-maximum-gap](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0164-maximum-gap) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2097-valid-arrangement-of-pairs](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/2097-valid-arrangement-of-pairs) |
@@ -118,6 +119,7 @@ This repository contains my LeetCode solutions, showcasing my problem-solving sk
 | [0133-clone-graph](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0133-clone-graph) |
 | [0142-linked-list-cycle-ii](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0142-linked-list-cycle-ii) |
 | [0146-lru-cache](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0146-lru-cache) |
+| [0149-max-points-on-a-line](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0149-max-points-on-a-line) |
 | [0166-fraction-to-recurring-decimal](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0166-fraction-to-recurring-decimal) |
 | [2262-total-appeal-of-a-string](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/2262-total-appeal-of-a-string) |
 | [2295-replace-elements-in-an-array](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/2295-replace-elements-in-an-array) |
@@ -250,6 +252,7 @@ This repository contains my LeetCode solutions, showcasing my problem-solving sk
 | [0070-climbing-stairs](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0070-climbing-stairs) |
 | [0089-gray-code](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0089-gray-code) |
 | [0096-unique-binary-search-trees](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0096-unique-binary-search-trees) |
+| [0149-max-points-on-a-line](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0149-max-points-on-a-line) |
 | [0166-fraction-to-recurring-decimal](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0166-fraction-to-recurring-decimal) |
 | [0319-bulb-switcher](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0319-bulb-switcher) |
 | [0672-bulb-switcher-ii](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0672-bulb-switcher-ii) |
@@ -524,4 +527,16 @@ This repository contains my LeetCode solutions, showcasing my problem-solving sk
 |  |
 | ------- |
 | [0146-lru-cache](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0146-lru-cache) |
+## Geometry
+|  |
+| ------- |
+| [0149-max-points-on-a-line](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0149-max-points-on-a-line) |
+## Euclidean Algorithm
+|  |
+| ------- |
+| [0149-max-points-on-a-line](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0149-max-points-on-a-line) |
+## Greatest Common Divisor
+|  |
+| ------- |
+| [0149-max-points-on-a-line](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0149-max-points-on-a-line) |
 <!---LeetCode Topics End-->
