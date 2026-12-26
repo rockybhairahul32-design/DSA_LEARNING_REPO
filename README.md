@@ -558,4 +558,8 @@ This repository contains my LeetCode solutions, showcasing my problem-solving sk
 |  |
 | ------- |
 | [0149-max-points-on-a-line](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0149-max-points-on-a-line) |
+## Database
+|  |
+| ------- |
+| [0180-consecutive-numbers](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0180-consecutive-numbers) |
 <!---LeetCode Topics End-->
