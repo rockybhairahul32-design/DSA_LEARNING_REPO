@@ -562,4 +562,5 @@ This repository contains my LeetCode solutions, showcasing my problem-solving sk
 |  |
 | ------- |
 | [0180-consecutive-numbers](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0180-consecutive-numbers) |
+| [0181-employees-earning-more-than-their-managers](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0181-employees-earning-more-than-their-managers) |
 <!---LeetCode Topics End-->
