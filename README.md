@@ -50,6 +50,7 @@ This repository contains my LeetCode solutions, showcasing my problem-solving sk
 | [0123-best-time-to-buy-and-sell-stock-iii](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0123-best-time-to-buy-and-sell-stock-iii) |
 | [0128-longest-consecutive-sequence](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0128-longest-consecutive-sequence) |
 | [0134-gas-station](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0134-gas-station) |
+| [0135-candy](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0135-candy) |
 | [0137-single-number-ii](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0137-single-number-ii) |
 | [0149-max-points-on-a-line](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0149-max-points-on-a-line) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0150-evaluate-reverse-polish-notation) |
@@ -198,6 +199,7 @@ This repository contains my LeetCode solutions, showcasing my problem-solving sk
 | [0055-jump-game](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0055-jump-game) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0134-gas-station](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0134-gas-station) |
+| [0135-candy](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0135-candy) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Bracket Sequences
