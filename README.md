@@ -62,6 +62,7 @@ This repository contains my LeetCode solutions, showcasing my problem-solving sk
 | [2104-sum-of-subarray-ranges](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/2104-sum-of-subarray-ranges) |
 | [2295-replace-elements-in-an-array](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/2295-replace-elements-in-an-array) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+| [3524-find-x-value-of-array-i](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/3524-find-x-value-of-array-i) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 | [3842-toggle-light-bulbs](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/3842-toggle-light-bulbs) |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
@@ -273,6 +274,7 @@ This repository contains my LeetCode solutions, showcasing my problem-solving sk
 | [0172-factorial-trailing-zeroes](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0172-factorial-trailing-zeroes) |
 | [0319-bulb-switcher](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0319-bulb-switcher) |
 | [0672-bulb-switcher-ii](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0672-bulb-switcher-ii) |
+| [3524-find-x-value-of-array-i](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/3524-find-x-value-of-array-i) |
 | [3894-traffic-signal-color](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/3894-traffic-signal-color) |
 ## Linked List
 |  |
@@ -327,6 +329,7 @@ This repository contains my LeetCode solutions, showcasing my problem-solving sk
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2262-total-appeal-of-a-string](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/2262-total-appeal-of-a-string) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+| [3524-find-x-value-of-array-i](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/3524-find-x-value-of-array-i) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 ## Simulation
 |  |
