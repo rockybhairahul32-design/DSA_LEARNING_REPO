@@ -110,6 +110,7 @@ This repository contains my LeetCode solutions, showcasing my problem-solving sk
 | [2262-total-appeal-of-a-string](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/2262-total-appeal-of-a-string) |
 | [3499-maximize-active-section-with-trade-i](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/3499-maximize-active-section-with-trade-i) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3894-traffic-signal-color](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/3894-traffic-signal-color) |
 ## Hash Table
 |  |
 | ------- |
@@ -272,6 +273,7 @@ This repository contains my LeetCode solutions, showcasing my problem-solving sk
 | [0172-factorial-trailing-zeroes](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0172-factorial-trailing-zeroes) |
 | [0319-bulb-switcher](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0319-bulb-switcher) |
 | [0672-bulb-switcher-ii](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0672-bulb-switcher-ii) |
+| [3894-traffic-signal-color](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/3894-traffic-signal-color) |
 ## Linked List
 |  |
 | ------- |
@@ -335,6 +337,7 @@ This repository contains my LeetCode solutions, showcasing my problem-solving sk
 | [0068-text-justification](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0068-text-justification) |
 | [2295-replace-elements-in-an-array](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/2295-replace-elements-in-an-array) |
 | [3842-toggle-light-bulbs](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/3894-traffic-signal-color) |
 ## Two Pointers
 |  |
 | ------- |
