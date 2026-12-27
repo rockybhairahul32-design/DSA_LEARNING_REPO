@@ -49,6 +49,7 @@ This repository contains my LeetCode solutions, showcasing my problem-solving sk
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0123-best-time-to-buy-and-sell-stock-iii](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0123-best-time-to-buy-and-sell-stock-iii) |
 | [0128-longest-consecutive-sequence](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0128-longest-consecutive-sequence) |
+| [0130-surrounded-regions](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0130-surrounded-regions) |
 | [0134-gas-station](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0134-gas-station) |
 | [0135-candy](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0135-candy) |
 | [0137-single-number-ii](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0137-single-number-ii) |
@@ -169,6 +170,7 @@ This repository contains my LeetCode solutions, showcasing my problem-solving sk
 | [0074-search-a-2d-matrix](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0074-search-a-2d-matrix) |
 | [0079-word-search](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0079-word-search) |
 | [0085-maximal-rectangle](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0085-maximal-rectangle) |
+| [0130-surrounded-regions](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0130-surrounded-regions) |
 ## Algorithm X
 |  |
 | ------- |
@@ -228,6 +230,7 @@ This repository contains my LeetCode solutions, showcasing my problem-solving sk
 | [0117-populating-next-right-pointers-in-each-node-ii](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0117-populating-next-right-pointers-in-each-node-ii) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0129-sum-root-to-leaf-numbers](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0129-sum-root-to-leaf-numbers) |
+| [0130-surrounded-regions](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0130-surrounded-regions) |
 | [0133-clone-graph](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0133-clone-graph) |
 | [0144-binary-tree-preorder-traversal](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0144-binary-tree-preorder-traversal) |
 | [0672-bulb-switcher-ii](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0672-bulb-switcher-ii) |
@@ -506,6 +509,7 @@ This repository contains my LeetCode solutions, showcasing my problem-solving sk
 | [0117-populating-next-right-pointers-in-each-node-ii](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0117-populating-next-right-pointers-in-each-node-ii) |
 | [0126-word-ladder-ii](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0126-word-ladder-ii) |
 | [0127-word-ladder](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0127-word-ladder) |
+| [0130-surrounded-regions](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0130-surrounded-regions) |
 | [0133-clone-graph](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0133-clone-graph) |
 | [0672-bulb-switcher-ii](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0672-bulb-switcher-ii) |
 ## DP on Trees
@@ -521,6 +525,7 @@ This repository contains my LeetCode solutions, showcasing my problem-solving sk
 |  |
 | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0128-longest-consecutive-sequence) |
+| [0130-surrounded-regions](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0130-surrounded-regions) |
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
