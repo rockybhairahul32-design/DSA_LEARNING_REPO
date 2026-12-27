@@ -102,6 +102,7 @@ This repository contains my LeetCode solutions, showcasing my problem-solving sk
 | [0126-word-ladder-ii](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0126-word-ladder-ii) |
 | [0127-word-ladder](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0127-word-ladder) |
 | [0131-palindrome-partitioning](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0131-palindrome-partitioning) |
+| [0132-palindrome-partitioning-ii](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0132-palindrome-partitioning-ii) |
 | [0165-compare-version-numbers](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0165-compare-version-numbers) |
 | [0166-fraction-to-recurring-decimal](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0166-fraction-to-recurring-decimal) |
 | [0168-excel-sheet-column-title](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0168-excel-sheet-column-title) |
@@ -329,6 +330,7 @@ This repository contains my LeetCode solutions, showcasing my problem-solving sk
 | [0123-best-time-to-buy-and-sell-stock-iii](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0123-best-time-to-buy-and-sell-stock-iii) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0131-palindrome-partitioning](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0131-palindrome-partitioning) |
+| [0132-palindrome-partitioning-ii](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0132-palindrome-partitioning-ii) |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2262-total-appeal-of-a-string](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/2262-total-appeal-of-a-string) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
