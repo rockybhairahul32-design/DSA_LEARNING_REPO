@@ -135,6 +135,7 @@ This repository contains my LeetCode solutions, showcasing my problem-solving sk
 | [0142-linked-list-cycle-ii](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0142-linked-list-cycle-ii) |
 | [0146-lru-cache](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0146-lru-cache) |
 | [0149-max-points-on-a-line](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0149-max-points-on-a-line) |
+| [0160-intersection-of-two-linked-lists](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0160-intersection-of-two-linked-lists) |
 | [0166-fraction-to-recurring-decimal](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0166-fraction-to-recurring-decimal) |
 | [2262-total-appeal-of-a-string](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/2262-total-appeal-of-a-string) |
 | [2295-replace-elements-in-an-array](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/2295-replace-elements-in-an-array) |
@@ -298,6 +299,7 @@ This repository contains my LeetCode solutions, showcasing my problem-solving sk
 | [0117-populating-next-right-pointers-in-each-node-ii](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0117-populating-next-right-pointers-in-each-node-ii) |
 | [0142-linked-list-cycle-ii](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0142-linked-list-cycle-ii) |
 | [0146-lru-cache](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0146-lru-cache) |
+| [0160-intersection-of-two-linked-lists](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0160-intersection-of-two-linked-lists) |
 ## Recursion
 |  |
 | ------- |
@@ -361,6 +363,7 @@ This repository contains my LeetCode solutions, showcasing my problem-solving sk
 | [0086-partition-list](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0086-partition-list) |
 | [0088-merge-sorted-array](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0088-merge-sorted-array) |
 | [0142-linked-list-cycle-ii](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0142-linked-list-cycle-ii) |
+| [0160-intersection-of-two-linked-lists](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0160-intersection-of-two-linked-lists) |
 | [0165-compare-version-numbers](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0165-compare-version-numbers) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0443-string-compression](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0443-string-compression) |
