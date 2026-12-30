@@ -58,6 +58,7 @@ This repository contains my LeetCode solutions, showcasing my problem-solving sk
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0164-maximum-gap](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0164-maximum-gap) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0189-rotate-array](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0189-rotate-array) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2097-valid-arrangement-of-pairs](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/2097-valid-arrangement-of-pairs) |
@@ -283,6 +284,7 @@ This repository contains my LeetCode solutions, showcasing my problem-solving sk
 | [0166-fraction-to-recurring-decimal](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0166-fraction-to-recurring-decimal) |
 | [0168-excel-sheet-column-title](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0168-excel-sheet-column-title) |
 | [0172-factorial-trailing-zeroes](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0172-factorial-trailing-zeroes) |
+| [0189-rotate-array](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0189-rotate-array) |
 | [0319-bulb-switcher](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0319-bulb-switcher) |
 | [0672-bulb-switcher-ii](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0672-bulb-switcher-ii) |
 | [3524-find-x-value-of-array-i](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/3524-find-x-value-of-array-i) |
@@ -369,6 +371,7 @@ This repository contains my LeetCode solutions, showcasing my problem-solving sk
 | [0160-intersection-of-two-linked-lists](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0160-intersection-of-two-linked-lists) |
 | [0165-compare-version-numbers](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0165-compare-version-numbers) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0189-rotate-array](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0189-rotate-array) |
 | [0443-string-compression](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0443-string-compression) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 ## Monotonic Stack
