@@ -593,6 +593,7 @@ This repository contains my LeetCode solutions, showcasing my problem-solving sk
 ## Database
 |  |
 | ------- |
+| [0176-second-highest-salary](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0176-second-highest-salary) |
 | [0180-consecutive-numbers](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0180-consecutive-numbers) |
 | [0181-employees-earning-more-than-their-managers](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0181-employees-earning-more-than-their-managers) |
 ## Topological Sort
