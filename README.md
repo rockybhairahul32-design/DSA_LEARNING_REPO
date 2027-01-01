@@ -82,6 +82,7 @@ This repository contains my LeetCode solutions, showcasing my problem-solving sk
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0278-first-bad-version](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0278-first-bad-version) |
 ## String
 |  |
 | ------- |
@@ -604,4 +605,8 @@ This repository contains my LeetCode solutions, showcasing my problem-solving sk
 |  |
 | ------- |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/rockybhairahul32-design/DSA_LEARNING_REPO/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
